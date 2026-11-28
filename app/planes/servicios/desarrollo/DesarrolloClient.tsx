@@ -237,6 +237,7 @@ export default function DesarrolloClient({
 }: DesarrolloClientProps) {
     const [selectedType, setSelectedType] = useState<string>('landing');
     const [selectedPayment, setSelectedPayment] = useState<string>('unique');
+    const [showAllSummaryFeatures, setShowAllSummaryFeatures] = useState(false);
 
     const currentType = DEVELOPMENT_TYPES.find(t => t.id === selectedType);
     const currentPayment = PAYMENT_OPTIONS.find(p => p.id === selectedPayment);
@@ -303,7 +304,10 @@ export default function DesarrolloClient({
                             return (
                                 <Col key={type.id} md={3} sm={6}>
                                     <button
-                                        onClick={() => setSelectedType(type.id)}
+                                        onClick={() => {
+                                            setSelectedType(type.id);
+                                            setShowAllSummaryFeatures(false);
+                                        }}
                                         className={`${styles.typeCard} ${isSelected ? styles.typeCardActive : ''}`}
                                     >
                                         <div className={`${styles.typeIcon} ${isSelected ? styles.typeIconActive : ''}`}>
@@ -461,19 +465,33 @@ export default function DesarrolloClient({
                                     <p className={styles.summaryDescription}>
                                         {currentPayment.description}
                                     </p>
-                                    <div className={styles.summaryFeatures}>
-                                        {currentType.features.slice(0, 3).map((feature, idx) => (
+                                    <div
+                                        className={styles.summaryFeatures}
+                                        id={`summary-features-${selectedType}`}
+                                    >
+                                        {(showAllSummaryFeatures
+                                            ? currentType.features
+                                            : currentType.features.slice(0, 3)
+                                        ).map((feature, idx) => (
                                             <span key={idx} className={styles.summaryTag}>
                                                 <FaCheckCircle className={styles.summaryCheck} />
                                                 {feature}
                                             </span>
                                         ))}
-                                        {currentType.features.length > 3 && (
-                                            <span className={styles.summaryTag}>
-                                                +{currentType.features.length - 3} más
-                                            </span>
-                                        )}
                                     </div>
+                                    {currentType.features.length > 3 && (
+                                        <button
+                                            type="button"
+                                            className={`${styles.summaryTag} ${styles.summaryToggle}`}
+                                            aria-expanded={showAllSummaryFeatures}
+                                            aria-controls={`summary-features-${selectedType}`}
+                                            onClick={() => setShowAllSummaryFeatures(!showAllSummaryFeatures)}
+                                        >
+                                            {showAllSummaryFeatures
+                                                ? 'Mostrar menos'
+                                                : `Ver las ${currentType.features.length - 3} inclusiones restantes`}
+                                        </button>
+                                    )}
                                 </div>
                             </Col>
                             <Col lg={5} className="text-lg-end">

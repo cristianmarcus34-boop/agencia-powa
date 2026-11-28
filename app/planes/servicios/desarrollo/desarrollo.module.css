@@ -445,6 +445,24 @@
     color: #cbd5e1;
 }
 
+.summaryToggle {
+    margin-top: 0.5rem;
+    border: 0;
+    font-family: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.summaryToggle:hover {
+    color: #ffffff;
+    background: rgba(129, 140, 248, 0.16);
+}
+
+.summaryToggle:focus-visible {
+    outline: 2px solid #818cf8;
+    outline-offset: 2px;
+}
+
 .summaryCheck {
     color: #818cf8;
     font-size: 0.6rem;
