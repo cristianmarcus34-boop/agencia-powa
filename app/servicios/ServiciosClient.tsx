@@ -35,137 +35,137 @@ interface ServiceCardProps {
 const SERVICES_DATA: ServiceData[] = [
     {
         icon: <FaLaptopCode />,
-        title: 'Desarrollo de Plataformas Web',
+        title: 'Sitios y sistemas web',
         description:
-            'Creamos la web o el sistema que necesitan tus clientes y tu equipo, con funciones definidas antes de empezar.',
+            'Creamos desde sitios para presentar tu negocio hasta sistemas que ayudan a tu equipo a organizar tareas e información.',
         fullDescription:
-            'Diseñamos y desarrollamos con tecnologías acordes al producto. Acordamos qué páginas y dispositivos medir, qué objetivos de rendimiento perseguir y qué SEO técnico incluir. Las métricas dependen también del hosting, el contenido, las integraciones y los servicios externos; por eso se definen según el contexto del proyecto.',
+            'Primero definimos qué páginas o funciones necesitás y quiénes van a usar el sistema. Después elegimos las herramientas adecuadas y dejamos por escrito el alcance, las pruebas y los servicios externos que hagan falta.',
         stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Core Web Vitals'],
         benefits: [
-            '⚡ Rendimiento medido en páginas y dispositivos acordados',
-            '🔎 SEO técnico detallado en la propuesta',
-            '📊 Arquitectura dimensionada al uso previsto',
-            '📱 Interfaz adaptable a desktop y mobile',
+            '📱 Adaptado a celulares y computadoras',
+            '🧭 Páginas y funciones definidas antes de empezar',
+            '🔎 Preparación para buscadores según el alcance',
+            '🧪 Pruebas de las funciones acordadas',
         ],
     },
     {
         icon: <FaMobileAlt />,
-        title: 'Aplicaciones móviles a medida',
+        title: 'Aplicaciones para celulares',
         description:
-            'Apps para que tus clientes o tu equipo resuelvan tareas desde iPhone y Android, con las funciones que tu operación necesita.',
+            'Aplicaciones para que tus clientes o tu equipo puedan hacer desde el celular las tareas que necesitan resolver.',
         fullDescription:
-            'Creamos experiencias mobile 100% nativas mediante Expo y React Native. Diseñamos sistemas con sincronización en tiempo real y persistencia de datos local (funcionamiento offline), asegurando que tus usuarios interactúen con tu marca de manera fluida, sin interrupciones ni pantallas colgadas. Ideal para apps de delivery, e-commerce y servicios on-demand.',
+            'Definimos qué podrán hacer las personas que usen la app, qué información hace falta y si hay que conectarla con otros sistemas. La publicación para Android o iPhone y funciones como usarla sin conexión se acuerdan según el proyecto.',
         stack: ['Expo Native', 'React Native', 'SQLite', 'Real-time Sync'],
         benefits: [
-            '📱 Funciona offline sin interrupciones',
-            '🔄 Sincronización en tiempo real',
-            '📦 Apps ligeras y optimizadas',
-            '🔐 Seguridad de datos en dispositivo',
+            '📱 Funciones pensadas para usar desde el celular',
+            '🔗 Conexión con otros sistemas, si se necesita',
+            '📲 Plataforma de publicación definida en la propuesta',
+            '🔐 Accesos y uso de datos acordados para el proyecto',
         ],
     },
     {
         icon: <FaShoppingCart />,
         title: 'Tienda online e integraciones',
         description:
-            'Mostrá productos, recibí pagos y organizá pedidos y envíos desde una tienda adaptada a tu negocio.',
+            'Mostrá tus productos, recibí pedidos y cobrá por internet con una tienda organizada según la forma de trabajar de tu negocio.',
         fullDescription:
-            'Integramos medios de pago, catálogo, inventario, envíos y medición según las herramientas y reglas que use tu negocio. Antes de implementar se definen los flujos, integraciones, volumen esperado y escenarios de prueba. La capacidad y disponibilidad dependen de la plataforma, la infraestructura y los proveedores elegidos.',
+            'Acordamos cómo se cargan los productos, qué medios de pago y envíos vas a usar y quién administrará los pedidos. También definimos qué herramientas externas conectar y qué pruebas hacer antes de publicar.',
         stack: ['MercadoPago / Stripe', 'Headless Commerce', 'Automation Pipelines'],
         benefits: [
-            '💳 Medio de pago acordado en el alcance',
-            '📦 Flujo de inventario y pedidos definido',
-            '📊 Eventos de medición especificados',
-            '🧪 Pruebas con escenarios de carga acordados',
+            '💳 Medios de pago y envíos definidos para tu negocio',
+            '📦 Catálogo y gestión de pedidos acordados',
+            '🧪 Pruebas del proceso de compra antes de publicar',
+            '🔌 Integraciones detalladas en la propuesta',
         ],
     },
     {
         icon: <FaSearchDollar />,
         title: 'Mejoras para buscadores (SEO)',
         description:
-            'Preparamos la estructura del sitio para que Google entienda su contenido; no se puede garantizar una posición.',
+            'Ordenamos la información del sitio para ayudar a Google a entender de qué trata; no se puede asegurar una posición en los resultados.',
         fullDescription:
-            'Revisamos arquitectura, indexabilidad, metadatos, datos estructurados y señales técnicas según el alcance acordado. Entregamos hallazgos y prioridades de mejora; el posicionamiento depende también del contenido, la competencia, la autoridad del dominio y los cambios de los buscadores, por lo que no se garantiza una posición ni un volumen de tráfico.',
+            'Revisamos cómo están organizadas las páginas, qué información muestran y si los buscadores pueden encontrarlas. Te compartimos los cambios recomendados. Aparecer en Google también depende del contenido, la competencia y los propios buscadores, así que no prometemos posiciones ni cantidad de visitas.',
         stack: ['Technical SEO', 'Schema Markup', 'Data Analytics', 'Semrush'],
         benefits: [
-            '📊 Auditoría técnica con hallazgos priorizados',
-            '🧭 Recomendaciones de arquitectura e indexabilidad',
-            '🧩 Metadatos y datos estructurados según alcance',
-            '📅 Seguimiento de métricas acordadas',
+            '📊 Revisión del sitio y prioridades de mejora',
+            '🧭 Organización de páginas y contenidos',
+            '🧩 Títulos y descripciones según el alcance',
+            '📅 Seguimiento de las métricas acordadas',
         ],
     },
     {
         icon: <FaTools />,
-        title: 'Mantenimiento y operación de plataformas',
+        title: 'Mantenimiento de sitios y sistemas',
         description:
-            'Actualizaciones, copias de seguridad, alertas y monitoreo según el plan; soporte humano y tiempos se acuerdan por escrito.',
+            'Cuidamos tu sitio o sistema con las tareas incluidas en el plan. El canal de atención y los tiempos de respuesta quedan acordados por escrito.',
         fullDescription:
-            'Configuramos despliegues, registros, alertas y respaldos según la arquitectura del sistema y el plan contratado. La frecuencia de revisión, los tiempos de respuesta, las ventanas de mantenimiento y los objetivos de disponibilidad se definen por escrito en el alcance o SLA correspondiente.',
+            'Según el plan, podemos revisar el funcionamiento, aplicar actualizaciones, configurar alertas y hacer copias de seguridad. Antes de empezar dejamos claro qué tareas incluye, con qué frecuencia y cómo pedir ayuda.',
         stack: ['Docker', 'Vercel Enterprise', 'CI/CD Git Automation'],
         benefits: [
-            '⚡ Deploy automatizado',
-            '🛡️ Revisiones de seguridad según el plan acordado',
-            '📦 Frecuencia de respaldos documentada',
-            '📊 Monitoreo, alertas y respuesta según SLA',
+            '🔄 Actualizaciones según el plan',
+            '🛡️ Revisiones de seguridad incluidas en el servicio',
+            '📦 Copias de seguridad según lo acordado',
+            '📞 Canal y tiempos de respuesta definidos',
         ],
     },
     {
         icon: <FaLightbulb />,
-        title: 'Consultoría de producto y primera versión (MVP)',
+        title: 'Planificación de una primera versión',
         description:
-            'Priorizamos qué construir primero para probar una idea con usuarios antes de ampliar la inversión.',
+            'Te ayudamos a decidir qué conviene construir primero para probar tu idea sin arrancar con un proyecto más grande de lo necesario.',
         fullDescription:
-            'Definimos una primera versión funcional (MVP), sus funciones prioritarias y cómo recoger comentarios de usuarios. El alcance, los supuestos a validar y las siguientes etapas se detallan antes de desarrollar.',
+            'Una primera versión funcional reúne lo esencial para que puedas probar una idea con usuarios. Definimos sus funciones, qué queremos aprender con esa prueba y qué podría agregarse más adelante.',
         stack: ['MVP Architecture', 'UI/UX Audit', 'Cloud Cost Optimization'],
         benefits: [
-            '🧪 Validación de mercado rápida',
-            '💰 Inversión ajustada a objetivos',
-            '📊 Feedback de usuarios reales',
-            '🔄 Iteración continua',
+            '🧪 Funciones prioritarias para una primera versión',
+            '💰 Alcance acorde a tus objetivos y presupuesto',
+            '📊 Una forma clara de recoger comentarios',
+            '🔄 Posibilidad de sumar mejoras por etapas',
         ],
     },
     {
         icon: <FaRocket />,
         title: 'Software por suscripción',
         description:
-            'Creamos un servicio digital que podés ofrecer mediante un abono, con funciones y costos operativos definidos para el proyecto.',
+            'Desarrollamos plataformas que permiten ofrecer un servicio digital con pago periódico, como una membresía o una herramienta online.',
         fullDescription:
-            'Diseñamos una primera versión funcional, el acceso de usuarios y el flujo de suscripción. Los medios de cobro, las comisiones, el alojamiento y el soporte se revisan antes de estimar inversión y fechas.',
-        stack: ['Next.js', 'Supabase', 'Stripe', 'MVP en 4-6 semanas'],
+            'Definimos cómo se registran las personas, qué reciben con cada plan y cómo se procesa el cobro. También detallamos las comisiones y los costos de alojamiento u otros servicios que puedan aplicar.',
+        stack: ['Next.js', 'Supabase', 'Stripe'],
         benefits: [
-            '🚀 MVP en 4-6 semanas',
-            '💰 Ingresos recurrentes',
-            '📈 Escalable desde el día 1',
-            '🔄 Suscripción mensual',
+            '👤 Registro y acceso de usuarios según el proyecto',
+            '💳 Flujo de suscripción y cobro definido',
+            '📋 Planes y funciones acordados',
+            '🧾 Costos de servicios externos explicados',
         ],
     },
     {
         icon: <FaCloudUploadAlt />,
         title: 'Automatización de tareas',
         description:
-            'Conectamos las herramientas que ya usás para reducir trabajo repetitivo, como copiar pedidos o enviar avisos.',
+            'Conectamos herramientas que ya usás para reducir tareas repetidas, como copiar pedidos o mandar avisos.',
         fullDescription:
-            'Tu negocio usa múltiples herramientas (WhatsApp, Google Sheets, CRMs, sistemas de stock) pero no se comunican entre sí. Nosotros las integramos y automatizamos flujos completos de trabajo. Así eliminamos tareas repetitivas, reducimos errores y liberamos tu tiempo para lo que realmente importa.',
+            'Revisamos qué pasos se repiten en tu trabajo y qué herramientas usás, por ejemplo planillas, sistemas de clientes o canales de consulta. Si es posible conectarlas, definimos qué tareas se automatizan y cuáles siguen necesitando revisión de una persona.',
         stack: ['Node.js', 'APIs', 'Webhooks', 'Automatización'],
         benefits: [
-            '🤖 Procesos automatizados',
-            '🔗 Integración con tus herramientas',
-            '📊 Dashboard de control',
-            '💸 Ahorro de tiempo y dinero',
+            '🔗 Conexión entre herramientas, si está disponible',
+            '🔁 Menos pasos manuales en las tareas acordadas',
+            '📊 Seguimiento del proceso, cuando se necesita',
+            '🧭 Reglas claras para revisar excepciones',
         ],
     },
     {
         icon: <FaBrain />,
         title: 'Productos digitales propios',
         description:
-            'Convertimos un servicio o conocimiento en un recurso digital para ofrecer online, como un curso, una herramienta o una plataforma.',
+            'Llevamos tu conocimiento o servicio a internet, por ejemplo con un curso, una herramienta o una plataforma.',
         fullDescription:
-            'Definimos el formato, las funciones, el contenido y la forma de acceso según el producto. La propuesta especifica qué se desarrolla, qué materiales aporta el cliente y qué costos externos pueden aplicar.',
+            'Definimos cómo se va a presentar y entregar el producto, qué materiales hacen falta y qué funciones necesita. La propuesta también aclara qué contenido aportás vos y qué costos externos pueden aplicar.',
         stack: ['Next.js', 'Tailwind CSS', 'UI/UX', 'Vercel'],
         benefits: [
-            '💼 Tu producto, tu propiedad',
-            '🔄 Ingresos pasivos',
-            '📦 Sin stock ni logística',
-            '📈 Escalable sin esfuerzo',
+            '💼 Un producto digital pensado para tu propuesta',
+            '🧭 Forma de acceso y entrega definida',
+            '📦 Materiales y contenidos acordados',
+            '🔄 Posibilidad de sumar mejoras por etapas',
         ],
     },
 ];
@@ -173,23 +173,23 @@ const SERVICES_DATA: ServiceData[] = [
 const PROCESS_STEPS: ProcessStep[] = [
     {
         phase: '01',
-        title: 'Discovery & Arquitectura',
-        desc: 'No tiramos una línea de código sin entender tu negocio. Auditamos tu infraestructura actual, modelamos la base de datos y definimos el stack tecnológico óptimo para mitigar riesgos financieros.',
+        title: 'Entendemos el proyecto',
+        desc: 'Conversamos sobre tu negocio, el problema que querés resolver y las herramientas que ya usás. Con eso definimos qué conviene hacer primero.',
     },
     {
         phase: '02',
-        title: 'Desarrollo Modular & CI/CD',
-        desc: 'Trabajamos con metodologías ágiles y despliegue continuo. Implementamos pipelines automatizados (CI/CD): cada funcionalidad pasa por entornos de staging controlados antes de ir a producción.',
+        title: 'Desarrollamos por etapas',
+        desc: 'Construimos las funciones acordadas y te mostramos los avances en un espacio de prueba antes de publicar el proyecto.',
     },
     {
         phase: '03',
-        title: 'QA & Pruebas de Carga',
-        desc: 'Definimos escenarios de prueba de rendimiento y seguridad según el uso previsto. Registramos resultados y hallazgos; la capacidad final depende de la infraestructura, las integraciones y el volumen acordado.',
+        title: 'Probamos lo acordado',
+        desc: 'Revisamos que las funciones principales respondan como esperamos y corregimos los problemas que encontremos antes de la entrega.',
     },
     {
         phase: '04',
-        title: 'Lanzamiento & Soporte Evolutivo',
-        desc: 'Desplegamos de forma transparente y sin interrupciones del servicio. Monitoreamos la salud de los servidores 24/7 y optimizamos la infraestructura de forma proactiva para acompañar tu crecimiento.',
+        title: 'Publicamos y seguimos',
+        desc: 'Preparamos la publicación y te entregamos el proyecto. El soporte y las mejoras posteriores se acuerdan según el servicio que necesites.',
     },
 ];
 
@@ -233,7 +233,7 @@ const ServiceCardItem = ({ service, index }: ServiceCardProps) => {
                         aria-hidden={!isExpanded}
                     >
                         <div>
-                            <span className={styles.detailSectionLabel}>DETALLE DE IMPLEMENTACIÓN</span>
+                            <span className={styles.detailSectionLabel}>QUÉ HARÍAMOS</span>
                             <p className={styles.fullDescription}>{fullDescription}</p>
 
                             <div className={styles.benefitsList}>
@@ -244,7 +244,7 @@ const ServiceCardItem = ({ service, index }: ServiceCardProps) => {
                                 ))}
                             </div>
 
-                            <span className={styles.detailSectionLabel}>TECNOLOGÍAS POSIBLES SEGÚN EL PROYECTO</span>
+                            <span className={styles.detailSectionLabel}>HERRAMIENTAS POSIBLES PARA CONSTRUIRLO</span>
                             <div className={styles.techStack}>
                                 {stack.map((tech) => (
                                     <span key={tech} className={styles.techBadge}>
@@ -274,28 +274,28 @@ const ServiceCardItem = ({ service, index }: ServiceCardProps) => {
 
 export default function ServiciosClient() {
     const trustSignals = [
-        { text: '✅ Código 100% tuyo', icon: <FaShieldAlt /> },
-        { text: '✅ Entregas cada 15 días', icon: <FaClock /> },
-        { text: '✅ Sin dependencia tecnológica', icon: <FaHandshake /> },
-        { text: '✅ Soporte post-lanzamiento', icon: <FaRocket /> },
+        { text: '✅ Entrega de código según propuesta', icon: <FaShieldAlt /> },
+        { text: '✅ Avances durante el desarrollo', icon: <FaClock /> },
+        { text: '✅ Accesos y materiales documentados', icon: <FaHandshake /> },
+        { text: '✅ Opciones de soporte después de publicar', icon: <FaRocket /> },
     ];
 
     const faqTrust = [
         {
             q: '¿El código es mío al finalizar?',
-            a: 'Sí. Te entregamos el repositorio completo con toda la propiedad intelectual. No quedás atado a nosotros.',
+            a: 'Sí. La propuesta detalla qué código y materiales se entregan al finalizar, para que puedas continuar con nosotros o con otro equipo.',
         },
         {
             q: '¿Puedo ver avances durante el desarrollo?',
-            a: 'Sí. Hacemos entregas parciales cada 15 días para que veas el progreso y puedas hacer ajustes a tiempo.',
+            a: 'Sí. Compartimos avances durante el desarrollo. La frecuencia y las instancias de revisión se acuerdan al definir el proyecto.',
         },
         {
             q: '¿Qué pasa si necesito cambios después del lanzamiento?',
-            a: 'Ofrecemos planes de mantenimiento flexibles. También te capacitamos para que puedas hacer cambios simples vos mismo.',
+            a: 'Podemos acordar un plan de mantenimiento o dejarte indicaciones para que puedas hacer ciertos cambios por tu cuenta.',
         },
         {
             q: 'No tengo mucho presupuesto, ¿pueden ayudarme?',
-            a: 'Sí. Trabajamos con pagos escalonados y priorizamos features para que puedas lanzar con lo esencial y crecer después.',
+            a: 'Podemos definir las funciones prioritarias y conversar sobre pagos por etapas, según el alcance del proyecto.',
         },
     ];
 
@@ -304,15 +304,14 @@ export default function ServiciosClient() {
             <Container>
                 {/* ===== HERO SECTION ===== */}
                 <header className="text-center mb-5">
-                    <span className={styles.badgePowa}>NUESTRO TOOLKIT TÉCNICO</span>
+                    <span className={styles.badgePowa}>QUÉ PODEMOS HACER POR TU NEGOCIO</span>
                     <h1 className={styles.titleMain}>
                         Servicios de{' '}
                         <span className={styles.textGradient}>Desarrollo Web en Quilmes</span>
                     </h1>
                     <p className={styles.subtitle}>
-                        Somos la agencia de desarrollo web en Quilmes que transforma la complejidad
-                        técnica en <strong>ventajas competitivas</strong> para PYMES y empresas de
-                        Zona Sur.
+                        Ayudamos a emprendimientos y empresas de Quilmes y Zona Sur a resolver
+                        necesidades concretas con sitios web, sistemas, aplicaciones y automatizaciones.
                     </p>
                 </header>
 
@@ -329,10 +328,10 @@ export default function ServiciosClient() {
                 </Row>
 
                 {/* ===== CARDS DE SERVICIOS ===== */}
-                <section aria-label="Nuestros Servicios Técnicos Extensivos" className="mb-5">
+                <section aria-label="Servicios para tu negocio" className="mb-5">
                     <div className={styles.sectionDivider}>
                         <FaStar className={styles.dividerIcon} />
-                        <span>DESARROLLOS DE SOLUCIONES TÉCNICAS PREMIUM</span>
+                        <span>SERVICIOS PARA TU NEGOCIO</span>
                         <FaStar className={styles.dividerIcon} />
                     </div>
                     <Row className="g-4">
@@ -361,18 +360,16 @@ export default function ServiciosClient() {
                                 <div className={styles.audienceIcon}>🚀</div>
                                 <h3 className={styles.audienceTitle}>Emprendedores</h3>
                                 <p className={styles.audienceDesc}>
-                                    Tenés una idea y necesitás validarla con un MVP profesional, sin gastar
-                                    una fortuna ni perder tiempo en tecnología.
+                                    Tenés una idea y querés definir una primera versión con las funciones esenciales antes de invertir en algo más grande.
                                 </p>
                             </div>
                         </Col>
                         <Col md={4}>
                             <div className={styles.audienceCard}>
                                 <div className={styles.audienceIcon}>🏢</div>
-                                <h3 className={styles.audienceTitle}>Empresas con web obsoleta</h3>
+                                <h3 className={styles.audienceTitle}>Empresas que quieren mejorar su web</h3>
                                 <p className={styles.audienceDesc}>
-                                    Tu sitio actual es lento, no convierte o no se ve bien en celular.
-                                    Necesitás un upgrade urgente para no perder ventas.
+                                    Tu sitio quedó desactualizado, cuesta usarlo desde el celular o no explica bien lo que ofrecés. Podemos revisar qué conviene mejorar.
                                 </p>
                             </div>
                         </Col>
@@ -381,8 +378,7 @@ export default function ServiciosClient() {
                                 <div className={styles.audienceIcon}>🛒</div>
                                 <h3 className={styles.audienceTitle}>Negocios que quieren vender online</h3>
                                 <p className={styles.audienceDesc}>
-                                    Ya tenés clientes, pero querés escalar con un e-commerce o plataforma de
-                                    servicios que funcione 24/7.
+                                    Querés mostrar tus productos, recibir pedidos y cobrar por internet. Definimos la tienda y las herramientas que necesita tu operación.
                                 </p>
                             </div>
                         </Col>
@@ -394,16 +390,15 @@ export default function ServiciosClient() {
                     <div className={styles.riskFreeSection}>
                         <Row className="align-items-center g-4">
                             <Col lg={5}>
-                                <span className={styles.badgePowa}>GARANTÍA POWA</span>
+                                <span className={styles.badgePowa}>CONDICIONES CLARAS</span>
                                 <h2
                                     className={styles.titleMain}
                                     style={{ fontSize: 'clamp(1.6rem, 2.5vw, 2.2rem)' }}
                                 >
-                                    Empezar con <span className={styles.textGradient}>POWA</span> es sin riesgo
+                                    Empezamos con <span className={styles.textGradient}>acuerdos claros</span>
                                 </h2>
                                 <p className={styles.subtitle} style={{ marginBottom: 0 }}>
-                                    No creemos en contratos que te aten. Creemos en resultados que te hagan
-                                    querer quedarte.
+                                    Antes de empezar, dejamos por escrito qué incluye el trabajo, cómo se paga y qué vas a recibir.
                                 </p>
                             </Col>
                             <Col lg={7}>
@@ -411,26 +406,25 @@ export default function ServiciosClient() {
                                     <div className={styles.riskFreeItem}>
                                         <FaCheckCircle className={styles.riskFreeIcon} />
                                         <div>
-                                            <h4>Sin permanencia</h4>
+                                            <h4>Condiciones por escrito</h4>
                                             <p>
-                                                Podés cancelar cuando quieras. No hay multas ni contratos de
-                                                fidelización.
+                                                La duración del servicio y las condiciones para finalizarlo quedan detalladas antes de empezar.
                                             </p>
                                         </div>
                                     </div>
                                     <div className={styles.riskFreeItem}>
                                         <FaCheckCircle className={styles.riskFreeIcon} />
                                         <div>
-                                            <h4>Pago por hitos</h4>
-                                            <p>Pagás a medida que avanzamos. No ponés todo el dinero al inicio.</p>
+                                            <h4>Modalidad de pago definida</h4>
+                                            <p>La propuesta indica el monto, las fechas y, si corresponde, los pagos asociados a cada etapa.</p>
                                         </div>
                                     </div>
                                     <div className={styles.riskFreeItem}>
                                         <FaCheckCircle className={styles.riskFreeIcon} />
                                         <div>
-                                            <h4>Código 100% tuyo</h4>
+                                            <h4>Código y accesos acordados</h4>
                                             <p>
-                                                Te llevás todo al finalizar. No dependés de nosotros para nada.
+                                                La propuesta detalla qué código, documentación y accesos recibís al finalizar.
                                             </p>
                                         </div>
                                     </div>
@@ -452,12 +446,12 @@ export default function ServiciosClient() {
                 {/* ===== SECCIÓN: EL PROCESO TÉCNICO BLINDADO ===== */}
                 <section aria-label="Nuestro Proceso de Trabajo" className="my-5 pt-4">
                     <div className="text-center mb-5">
-                        <span className={styles.badgePowa}>METODOLOGÍA SENIOR</span>
+                        <span className={styles.badgePowa}>CÓMO TRABAJAMOS</span>
                         <h2 className={styles.titleMain}>
                             Cómo protegemos <span className={styles.textGradient}>tu desarrollo</span>
                         </h2>
                         <p className={styles.subtitle} style={{ marginBottom: 0 }}>
-                            Un proceso transparente que elimina la incertidumbre y garantiza resultados.
+                            Un proceso para que sepas qué esperar, cómo revisar los avances y qué incluye cada etapa.
                         </p>
                     </div>
                     <Row className="g-4">
@@ -487,7 +481,7 @@ export default function ServiciosClient() {
                     <div className={styles.whyUsSection}>
                         <Row className="align-items-center g-4">
                             <Col lg={6}>
-                                <span className={styles.badgePowa}>VENTAJAS COMPETITIVAS</span>
+                                <span className={styles.badgePowa}>NUESTRO COMPROMISO</span>
                                 <h2
                                     className={styles.titleMain}
                                     style={{ fontSize: 'clamp(1.8rem, 3vw, 2.5rem)' }}
@@ -498,20 +492,18 @@ export default function ServiciosClient() {
                                     <div className={styles.whyUsItem}>
                                         <FaCheckCircle className={styles.whyUsIcon} />
                                         <div>
-                                            <h4>Arquitectura Escalable</h4>
+                                            <h4>Una solución acorde a tu proyecto</h4>
                                             <p>
-                                                Diseñamos sistemas que crecen con tu negocio, sin necesidad de
-                                                reescribir código.
+                                                Elegimos una forma de construir que tenga sentido para las funciones y el uso previstos. Si el negocio cambia, evaluamos juntos los siguientes pasos.
                                             </p>
                                         </div>
                                     </div>
                                     <div className={styles.whyUsItem}>
                                         <FaCheckCircle className={styles.whyUsIcon} />
                                         <div>
-                                            <h4>Propiedad Intelectual 100%</h4>
+                                            <h4>Código y accesos acordados</h4>
                                             <p>
-                                                El código es tuyo. No hay dependencia tecnológica ni contratos de
-                                                permanencia.
+                                                La propuesta detalla qué código, documentación y accesos se entregan al finalizar.
                                             </p>
                                         </div>
                                     </div>
@@ -520,18 +512,16 @@ export default function ServiciosClient() {
                                         <div>
                                             <h4>Entregas Parciales</h4>
                                             <p>
-                                                Ves resultados cada 15 días. No esperas al final del proyecto para
-                                                validar.
+                                                Revisás los avances en las etapas acordadas y podés compartir tus comentarios durante el desarrollo.
                                             </p>
                                         </div>
                                     </div>
                                     <div className={styles.whyUsItem}>
                                         <FaCheckCircle className={styles.whyUsIcon} />
                                         <div>
-                                            <h4>Soporte 24/7</h4>
+                                            <h4>Soporte según el plan</h4>
                                             <p>
-                                                Tu plataforma monitoreada constantemente con respuesta garantizada
-                                                en SLA.
+                                                El canal, el horario y los tiempos de respuesta dependen del servicio contratado y quedan definidos por escrito.
                                             </p>
                                         </div>
                                     </div>
@@ -599,15 +589,14 @@ export default function ServiciosClient() {
                                     className={styles.cardTitle}
                                     style={{ fontSize: '1.6rem', marginBottom: '12px' }}
                                 >
-                                    ¿Tenés dudas sobre infraestructura, metodologías o presupuestos?
+                                ¿Tenés dudas sobre costos, tiempos o qué solución necesitás?
                                 </h3>
                                 <p
                                     className={styles.cardDescription}
                                     style={{ marginBottom: 0, maxWidth: '90%' }}
                                 >
-                                    Centralizamos todas las respuestas sobre propiedad del código,
-                                    integraciones, tiempos de desarrollo y soporte en nuestro módulo de
-                                    soporte técnico.
+                                    En las preguntas frecuentes explicamos cómo trabajamos, qué se entrega,
+                                    cuánto puede llevar y qué opciones de soporte ofrecemos.
                                 </p>
                             </Col>
                             <Col lg={4} className="text-lg-end">
@@ -615,7 +604,7 @@ export default function ServiciosClient() {
                                     href="/faq"
                                     className={`text-decoration-none ${styles.btnPowaOutline}`}
                                 >
-                                    EXPLORAR PREGUNTAS FRECUENTES
+                                    VER PREGUNTAS FRECUENTES
                                 </Link>
                             </Col>
                         </Row>

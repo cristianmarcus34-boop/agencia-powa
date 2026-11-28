@@ -53,10 +53,10 @@ const featuredTechStack = [
 ];
 
 const processItems = [
-    { id: 'req', step: '01', icon: <FaSearch />, title: 'Requerimientos & Briefing', desc: 'Armamos un formulario técnico bien detallado para entender tu negocio, qué integraciones necesitás y dónde se te está yendo la plata.' },
-    { id: 'dev', step: '02', icon: <FaCode />, title: 'Desarrollo & Staging', desc: 'Codeamos bajo un manual de estilo riguroso. Vas a tener un entorno de pruebas privado para ver los avances en tiempo real, sin sorpresas.' },
-    { id: 'qa', step: '03', icon: <FaCheckCircle />, title: 'QA & Despliegue Cloud', desc: 'Probamos todo bajo presión: carga, seguridad y performance. El lanzamiento se hace con infraestructura escalable y control de cambios.' },
-    { id: 'delivery', step: '04', icon: <FaRocket />, title: 'Acta de Entrega Final', desc: 'Te transferimos el repositorio, credenciales limpias y toda la documentación técnica. El código es tuyo, sin vueltas.' },
+    { id: 'req', step: '01', icon: <FaSearch />, title: 'Entendemos lo que necesitás', desc: 'Conversamos sobre tu negocio, qué problema querés resolver y qué herramientas necesitás conectar. Con eso definimos juntos el alcance y las prioridades.' },
+    { id: 'dev', step: '02', icon: <FaCode />, title: 'Desarrollamos y revisás avances', desc: 'Construimos el proyecto por etapas y te mostramos los avances en un espacio de prueba. Así podés darnos tu opinión antes de la entrega final.' },
+    { id: 'qa', step: '03', icon: <FaCheckCircle />, title: 'Probamos antes de publicar', desc: 'Revisamos las funciones acordadas en celulares y computadoras, corregimos los problemas encontrados y preparamos el lanzamiento.' },
+    { id: 'delivery', step: '04', icon: <FaRocket />, title: 'Te entregamos el proyecto', desc: 'Al finalizar, recibís el código, los accesos y la documentación incluidos en la propuesta. También dejamos claro cómo seguir con el mantenimiento, si lo necesitás.' },
 ];
 
 // 🔥 SERVICIOS SUPERIORMENTE PROFESIONALIZADOS Y PERSUASIVOS
@@ -64,57 +64,57 @@ const serviceItems = [
     {
         id: 'web',
         icon: <FaCode />,
-        title: 'Sistemas Web Escalables',
-        desc: 'Plataformas a medida, E-commerce de alto rendimiento y paneles internos sincronizados con tus procesos reales de negocio.',
+        title: 'Sitios y sistemas web',
+        desc: 'Desde una web para presentar tu negocio hasta un sistema para organizar tareas, consultas, ventas o información de tu equipo.',
         link: '/planes/servicios/desarrollo',
-        tag: 'Arquitectura Cloud'
+        tag: 'A medida'
     },
     {
         id: 'mobile',
         icon: <FaMobileAlt />,
-        title: 'Apps Nativas Android & iOS',
-        desc: 'Desarrollo mobile de alto rendimiento con Expo y React Native, listas para publicar y escalar en Google Play Store.',
+        title: 'Aplicaciones para celulares',
+        desc: 'Creamos aplicaciones para que tus clientes o tu equipo puedan hacer desde el celular las tareas que hoy necesitan resolver.',
         link: '/apps',
-        tag: 'Play Store Ready'
+        tag: 'Android y más'
     },
     {
         id: 'data',
         icon: <FaDatabase />,
-        title: 'Gestión de Datos & Supabase',
-        desc: 'Bases de datos relacionales robustas, políticas de seguridad RLS avanzadas y dashboards operativos en tiempo real.',
+        title: 'Organización de datos',
+        desc: 'Ordenamos la información de tu negocio para que puedas consultarla, actualizarla y compartirla con las personas adecuadas.',
         link: '/planes/servicios/desarrollo',
-        tag: 'Alta Seguridad'
+        tag: 'Información ordenada'
     },
     {
         id: 'auto',
         icon: <FaCogs />,
-        title: 'Automatización de Procesos',
-        desc: 'Conectamos tus herramientas (CRM, APIs de pago, WhatsApp) para eliminar tareas manuales repetitivas y errores operativos.',
+        title: 'Automatización de tareas',
+        desc: 'Conectamos herramientas que ya usás para reducir tareas repetidas, como cargar pedidos o enviar avisos.',
         link: '/planes/servicios/desarrollo',
-        tag: 'Eficiencia Operativa'
+        tag: 'Menos tareas manuales'
     },
     {
         id: 'ai',
         icon: <FaBrain />,
-        title: 'Integración de IA & LLMs',
-        desc: 'Implementamos asistentes inteligentes, motores de recomendación y flujos automatizados con Groq y Gemini adaptados a tu operativa.',
+        title: 'Herramientas con inteligencia artificial',
+        desc: 'Evaluamos si la inteligencia artificial puede ayudarte a responder consultas, encontrar información o agilizar una tarea concreta.',
         link: '/planes/servicios/desarrollo',
-        tag: 'Inteligencia Aplicada'
+        tag: 'Según tu necesidad'
     },
     {
         id: 'maint',
         icon: <FaCloudUploadAlt />,
-        title: 'Mantenimiento Evolutivo',
-        desc: 'Tu software siempre al día. Monitoreo proactivo de performance, parches de seguridad y optimización continua mes a mes.',
+        title: 'Mantenimiento y soporte',
+        desc: 'Mantenemos tu sitio o sistema según el plan acordado: revisamos su funcionamiento, atendemos consultas y hacemos las tareas incluidas.',
         link: '/planes',
-        tag: 'Soporte 24/7'
+        tag: 'Planes mensuales'
     },
 ];
 
 const securityItems = [
-    { id: 'nda', icon: <FaFileContract className={styles.securityListIcon} />, boldText: 'NDA (Acuerdo de Confidencialidad) Obligatorio:', text: ' Resguardamos tu idea y tus datos comerciales bajo contrato legal firmado desde el día cero.' },
-    { id: 'rls', icon: <FaLock className={styles.securityListIcon} />, boldText: 'Estrategia Zero Hardcoding & RLS:', text: ' Aislamos tus accesos con variables de entorno estrictas y Row Level Security nativo en Supabase.' },
-    { id: 'repo', icon: <FaCode className={styles.securityListIcon} />, boldText: 'Repositorio Privado Exclusivo:', text: ' Tu código base vive en un entorno Git único e independiente, listo para cualquier auditoría futura.' },
+    { id: 'nda', icon: <FaFileContract className={styles.securityListIcon} />, boldText: 'Confidencialidad:', text: ' Si el proyecto lo requiere, acordamos por escrito cómo cuidar la información que compartas.' },
+    { id: 'rls', icon: <FaLock className={styles.securityListIcon} />, boldText: 'Accesos protegidos:', text: ' Configuramos permisos para que cada persona pueda acceder solo a la información que necesita, según la plataforma.' },
+    { id: 'repo', icon: <FaCode className={styles.securityListIcon} />, boldText: 'Código resguardado:', text: ' Guardamos el trabajo en un espacio privado y acordamos cómo se entrega al finalizar el proyecto.' },
 ];
 
 const stats = [
@@ -140,13 +140,13 @@ export default function HomePage() {
                                 <div className={styles.badgePowa}>
                                     <span className={styles.badgePulseDot} />
                                     <FaMapMarkerAlt className="me-1 flex-shrink-0" />
-                                    <span>Quilmes, Buenos Aires · Software Factory & Consultoría IT</span>
+                                    <span>Quilmes, Buenos Aires · Desarrollo web y software a medida</span>
                                 </div>
                                 <h1 className={styles.heroTitleMain}>
                                     Agencia de <span className={styles.textGradient}>Desarrollo Web en Quilmes</span> para PYMES y empresas
                                 </h1>
                                 <p className={styles.heroSubtitleModern}>
-                                    <strong>Tu competencia ya está online. ¿Vos también?</strong> Diseñamos y desarrollamos sitios, plataformas y automatizaciones que <strong>te hacen ganar tiempo y clientes</strong>. Sin vueltas, sin letra chica, con el código en tus manos.
+                                    <strong>¿Querés que tu negocio tenga una mejor presencia online?</strong> Diseñamos sitios, sistemas y automatizaciones para ayudarte a atender consultas y organizar tareas. Te explicamos las opciones con claridad y acordamos qué incluye cada proyecto.
                                 </p>
                                 <div className="d-flex flex-wrap gap-3 mt-4">
                                     <Link href="/contact" className={`${styles.btnPowaPrimary} text-decoration-none`}>
@@ -188,8 +188,8 @@ export default function HomePage() {
             {/* TECH STACK (server) */}
             <section className={styles.techStackSection}>
                 <Container>
-                    <h2 className={styles.techLabel}>Stack tecnológico de alto rendimiento</h2>
-                    <p className={styles.sectionSubtitle}>Trabajamos con arquitecturas modernas y escalables para garantizar velocidad, seguridad y cero costo de infraestructura inicial.</p>
+                    <h2 className={styles.techLabel}>Tecnologías que usamos</h2>
+                    <p className={styles.sectionSubtitle}>Elegimos las herramientas según lo que necesite cada proyecto. Los costos de alojamiento, dominios y servicios externos se aclaran en la propuesta.</p>
                     <div className={styles.stackSlider}>
                         <div className={styles.stackTrack}>
                             {[...featuredTechStack, ...featuredTechStack].map((tech, idx) => (
@@ -236,8 +236,8 @@ export default function HomePage() {
                 <Container>
                     <div className={styles.sectionHeader}>
                         <span className={styles.sectionBadge}>METODOLOGÍA</span>
-                        <h2 className={styles.sectionTitle}>Nuestro ADN de <span className={styles.textGradient}>Ingeniería</span></h2>
-                        <p className={styles.sectionSubtitle}>Un flujo de trabajo predecible, transparente y blindado de punta a punta.</p>
+                        <h2 className={styles.sectionTitle}>Un proceso claro para <span className={styles.textGradient}>tu proyecto</span></h2>
+                        <p className={styles.sectionSubtitle}>Te contamos qué vamos a hacer, revisás los avances y acordamos cada etapa antes de seguir.</p>
                     </div>
                     <Row className="g-4">
                         {processItems.map((item) => (
@@ -261,8 +261,8 @@ export default function HomePage() {
                 <Container>
                     <div className={styles.sectionHeader}>
                         <span className={styles.sectionBadge}>SERVICIOS</span>
-                        <h2 className={styles.sectionTitle}>Un socio tecnológico, <span className={styles.textGradient}>distintas capacidades</span></h2>
-                        <p className={styles.sectionSubtitle}>Elegimos una solución proporcional a tu desafío: desde una mejora puntual hasta un producto digital a medida de alto impacto.</p>
+                        <h2 className={styles.sectionTitle}>Tecnología para resolver <span className={styles.textGradient}>necesidades concretas</span></h2>
+                        <p className={styles.sectionSubtitle}>Te ayudamos a elegir una solución acorde a tu negocio, desde una mejora puntual hasta un desarrollo hecho a medida.</p>
                     </div>
                     <Row className="g-4">
                         {serviceItems.map((item) => (
@@ -368,12 +368,12 @@ export default function HomePage() {
                 <Container className="px-3 px-sm-4">
                     <Row className="align-items-center gy-4 gx-lg-5">
                         <Col lg={6}>
-                            <div className={styles.badgeSecurity}><FaShieldAlt className="me-2" /> Estándar de Seguridad Corporativa</div>
+                            <div className={styles.badgeSecurity}><FaShieldAlt className="me-2" /> Cuidado de tu información</div>
                             <h2 className={styles.sectionTitle} style={{ marginBottom: '1.5rem' }}>
-                                Tu propiedad intelectual, <br /><span className={styles.textGradient}>completamente blindada.</span>
+                                Tu proyecto, <br /><span className={styles.textGradient}>con reglas claras.</span>
                             </h2>
                             <p className={styles.sectionSubtitle} style={{ marginBottom: '2rem', fontSize: '1.05rem', lineHeight: '1.7', marginLeft: 0, textAlign: 'left' }}>
-                                En la industria del software, la seriedad no se demuestra solo escribiendo código, sino protegiendo el negocio del cliente. En cada desarrollo metemos protocolos de nivel enterprise.
+                                Antes de empezar, acordamos cómo se cuidan los accesos, la información y el código de tu proyecto. Las medidas concretas quedan detalladas según el tipo de desarrollo.
                             </p>
                             <ul className={styles.securityList}>
                                 {securityItems.map((item) => (
